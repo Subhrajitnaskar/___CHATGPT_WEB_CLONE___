@@ -1,1 +1,2 @@
-# ___CHATGPT_WEB_CLONE___
+# SigmaGPT
+A MERN based ChatGPT replica implemented from scratch using OpenAI.
